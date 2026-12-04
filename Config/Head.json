@@ -1,0 +1,33 @@
+{
+    "KernelEnabled": true,
+    "MasterKey": "CYRUS-MASTER-BARAO-2026",
+    "PremiumKey": "CYRUS-PREMIUM-BARAO-PERM",
+    "PremiumKeys": [
+        "CYRUS-PREMIUM-BARAO-PERM"
+    ],
+    "ThemeSelect": "violet",
+    "OpenIcon": "rbxassetid://106423297301247",
+    "SoundId": "rbxassetid://125061692545569",
+    "SoundVolume": 1,
+    "BuyDiscord": "https://discord.gg/RCkCmkTFaf",
+    "ValidateUrl": "https://cyrus-hub-backend.vercel.app/api/validate",
+    "ConfigUrl": "https://cyrus-hub-backend.vercel.app/api/config",
+    "ScriptsUrl": "https://cyrus-hub-backend.vercel.app/api/scripts",
+    "LinksUrl": "https://cyrus-hub-backend.vercel.app/api/links",
+    "AnalyticsUrl": "https://cyrus-hub-backend.vercel.app/api/analytics",
+    "_themes_available": [
+        "violet",
+        "amethyst",
+        "carbon",
+        "dark",
+        "darker",
+        "midnight",
+        "obsidian",
+        "forest",
+        "teal",
+        "sapphire",
+        "gold",
+        "crimson"
+    ],
+    "_note_logo": "Substitua OpenIcon pelo asset do martelo Thor (logo roxo) quando subir no Roblox/GitHub"
+}
